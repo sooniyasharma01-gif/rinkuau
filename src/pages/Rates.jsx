@@ -71,15 +71,30 @@ export default function Rates() {
 
       {/* DEPOSIT */}
       <div className="deposit-card reveal" ref={deposit}>
-        <p className="deposit-card-title">Booking & Deposit</p>
+        <p className="deposit-card-title">Booking & Payment</p>
+
+        {/* INDIAN ACCOUNT ONLY NOTICE */}
+        <div className="deposit-row deposit-row--india">
+          <span className="deposit-icon">🇮🇳</span>
+          <div className="india-block">
+            <p className="india-block-title">Indian Account Payments Only</p>
+            <p className="india-block-body">
+              All payments are accepted exclusively via my <strong>Indian bank account</strong>. This is non-negotiable and applies to both the deposit and the full rate.
+            </p>
+            <ul className="india-block-list">
+              <li><strong>Why Indian account?</strong> — I'm an independent private worker. Payments through an Indian account keep our arrangement completely outside the Australian banking and tax system. This protects both of us — there is no traceable record on either side.</li>
+              <li><strong>No Australian bank transfers.</strong> — Australian transfers leave a paper trail with your name, timestamp, and amount on record. I don't accept these for privacy reasons.</li>
+              <li><strong>No PayID, no PayPal, no crypto.</strong> — Indian account transfer only. It's simple, clean, and leaves nothing behind.</li>
+              <li><strong>Your privacy is fully protected.</strong> — No transaction will ever appear on your Australian bank statement in a way that identifies what it was for. It simply shows as an international transfer.</li>
+            </ul>
+            <p className="india-block-footer">Account details are shared privately once we've confirmed a date. Message me to get started.</p>
+          </div>
+        </div>
+
         <div className="deposit-row">
           <span className="deposit-icon">💳</span>
-          <span>A <strong>AUD $100</strong> is due via <strong>Bank Transfer</strong> at the time of booking — this goes towards your total. The remainder is paid prior to our meeting.</span>
+          <span>A <strong>AUD $100 deposit</strong> is required at the time of booking — paid to my Indian account. This goes towards your total. The remainder is paid the same way before we meet.</span>
         </div>
-        {/* <div className="deposit-row">
-          <span className="deposit-icon">🇮🇳</span>
-          <span>Pay on my <strong>Indian account</strong> and get <strong>10% off</strong> the total rate.</span>
-        </div> */}
         <div className="deposit-row deposit-row--trust">
           <span className="deposit-icon">🛡️</span>
           <div className="trust-block">

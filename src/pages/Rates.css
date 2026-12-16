@@ -801,7 +801,71 @@
   opacity: 0;
 }
 
-/* ── STICKY BOOK BAR (mobile) ── */
+/* ── INDIAN ACCOUNT BLOCK ── */
+.deposit-row--india {
+  background: linear-gradient(135deg, rgba(255, 153, 51, 0.08) 0%, rgba(19, 136, 8, 0.06) 100%);
+  border: 1px solid rgba(255, 153, 51, 0.3);
+  border-radius: 12px;
+  padding: 20px 18px;
+  margin-bottom: 4px;
+  border-bottom: none !important;
+  align-items: flex-start;
+}
+
+.india-block {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.india-block-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 17px;
+  font-weight: 600;
+  color: #c4762a;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+.india-block-body {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  color: #444;
+  line-height: 1.75;
+  margin: 0;
+}
+
+.india-block-list {
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+}
+
+.india-block-list li {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.75;
+}
+
+.india-block-list li strong {
+  color: #333;
+  font-weight: 500;
+}
+
+.india-block-footer {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 15px;
+  font-style: italic;
+  color: #c4762a;
+  border-top: 1px solid rgba(255, 153, 51, 0.2);
+  padding-top: 10px;
+  margin: 0;
+}
+
+
 .sticky-book-bar {
   display: none;
 }
