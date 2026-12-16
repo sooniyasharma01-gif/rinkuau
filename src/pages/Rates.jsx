@@ -53,7 +53,7 @@ export default function Rates() {
       <div className="rates-profile-img">
         <img src={g8Img} alt="Shruti" />
         <div className="rates-profile-overlay">
-          <span>auteena.com</span>
+          <span>yoursshruti.com</span>
         </div>
       </div>
 
@@ -74,7 +74,13 @@ export default function Rates() {
         <p className="deposit-card-title">Booking & Payment</p>
 
         {/* INDIAN ACCOUNT ONLY NOTICE */}
+
+        <div className="deposit-row">
+          <span className="deposit-icon">💳</span>
+          <span>A <strong>AUD $100 deposit</strong> is required at the time of booking — paid to my Indian account. This goes towards your total. The remainder is paid the same way before we meet.</span>
+        </div>
         <div className="deposit-row deposit-row--india">
+
           <span className="deposit-icon">🇮🇳</span>
           <div className="india-block">
             <p className="india-block-title">Indian Account Payments Only</p>
@@ -91,10 +97,7 @@ export default function Rates() {
           </div>
         </div>
 
-        <div className="deposit-row">
-          <span className="deposit-icon">💳</span>
-          <span>A <strong>AUD $100 deposit</strong> is required at the time of booking — paid to my Indian account. This goes towards your total. The remainder is paid the same way before we meet.</span>
-        </div>
+
         <div className="deposit-row deposit-row--trust">
           <span className="deposit-icon">🛡️</span>
           <div className="trust-block">
