@@ -79,7 +79,7 @@ export default function Rates() {
           <div className="india-block">
             <p className="india-block-title">Indian Account Payments Only</p>
             <p className="india-block-body">
-              All payments are accepted exclusively via my <strong>Indian bank account</strong>. This is non-negotiable and applies to both the deposit and the full rate.
+              All payments are accepted exclusively via my <strong>Indian bank account</strong>. This is non-negotiable and applies to the full rate.
             </p>
             <ul className="india-block-list">
               <li><strong>Why Indian account?</strong> — I'm an independent private worker. Payments through an Indian account keep our arrangement completely outside the Australian banking and tax system. This protects both of us — there is no traceable record on either side.</li>
@@ -133,7 +133,7 @@ export default function Rates() {
         <div className="deposit-row">
           <span className="deposit-icon">🏦</span>
           <div className="payid-block">
-            <p className="payid-label">Pay via Bank Transfer</p>
+            <p className="payid-label">Pay via Wise , Remilty , Tap Tap send or any international transfer app</p>
             {/* <div className="bank-details" style={{marginTop: '8px'}}>
               <div className="bank-details-row"><span>Account Name</span><strong>Prabhjot Singh Sidhu</strong></div>
               <div className="bank-details-row"><span>BSB</span><strong>124-899</strong></div>
